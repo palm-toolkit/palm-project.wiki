@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Academic_Information_Sources**
+> [Wiki](Home) ▸ **Academic-Information-Sources**
 
 **PALM** collects academic information from  many sources. These include information from five academic networks ( Google Scholar, Mendeley, Microsoft Academic Search, CiteseerX, DBLP) and information from academic digital libraries such as ieeexplore.ieee.org, computer.org, link.springer.com, etc, by scraping the webpage and/or extracting the publicly available PDF format.
 
