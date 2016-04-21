@@ -8,5 +8,5 @@
 
 ## Inside PALM
 
-* [Academic Information SOurces](/palm-toolkit/palm-project/wiki/Academic-Information-Sources)
+* [Academic Information Sources](/palm-toolkit/palm-project/wiki/Academic-Information-Sources)
 
