@@ -1,0 +1,14 @@
+# PALM Installation Guideline
+
+## Setting Up Environment
+
+### Java Version
+
+PALM is a Java project you need to have Java SE 7  installed and configured on your system. Currently the project is configured to use Java 1.7 (Java SE 7). You can change the Java version to the newest version, if it is necessary (probably in order to improve performance and security). In fact, PALM has been successfully tested for running on Java SE 8. 
+
+In order to change the Java version on the project, you need to change *pom.xml* on parent module *palm-project* and change the value of variable *<jdk.version>* on the *properties* section. Do not forget also to configure or to change the Java compiler version on Maven Build configuration. See picture below.
+![Setting up java version maven](http://palm-toolkit.github.io/palm-project/guideline/images/IDE-eclipse-maven-build.jpg)
+
+### IDE
+
+Choosing a right IDE is one important step on project development. PALM was developed with Eclipse IDE. It is recommended that you 
