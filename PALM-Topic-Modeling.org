@@ -1,0 +1,10 @@
+## Topic Modeling 
+
+In machine learning and natural language processing, a topic model is a type of statistical model for discovering the abstract "topics" that occur in a collection of documents. Topic modeling is a frequently used text-mining tool for discovery of hidden semantic structures in a text body. PALM makes use of MALLET (Machine Learning for Language Toolkit) in order to extract topics over our set of documents covering publications from researchers, conferences and circles. 
+
+### How to Instal Mallet in my computer?
+On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a really simple tutorial of how to install MALLET on your pc. 
+
+### How to integrate MALLET in the already build PALM project?
+* First download the MALLET repository on MALLET page. We make use of MALLET 2.08 version. You can find also MALLET on our repository. In order to include it with palm-analytics you have to run the following under Running Configurations on Eclipse: 
+
