@@ -7,4 +7,6 @@ On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a reall
 
 ### How to integrate MALLET in the already build PALM project?
 * First download the MALLET repository on MALLET page. We make use of MALLET 2.08 version. You can find also MALLET on our repository. In order to include it with palm-analytics you have to run the following under Running Configurations on Eclipse: 
+               -clean install -Dmaven.test.skip=true
+
 
