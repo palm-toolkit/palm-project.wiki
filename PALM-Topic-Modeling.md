@@ -5,8 +5,7 @@ In machine learning and natural language processing, a topic model is a type of 
 ### How to Instal Mallet in my computer?
 On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a really simple tutorial of how to install MALLET on your pc. 
 
-### How to integrate MALLET in the already build PALM project?
-* First download the MALLET repository on MALLET page. We make use of MALLET 2.08 version. You can find also MALLET on our repository. In order to include it with palm-analytics you have to run the following under Running Configurations on Eclipse: 
-               -clean install -Dmaven.test.skip=true
+### How to integrate MALLET in the already built PALM project?
+* First download the MALLET repository on MALLET page. We make use of MALLET 2.08 version. You can find also MALLET on our repository. In order to include it with palm-analytics you have to run the following under Running Configurations:  **clean install -Dmaven.test.skip=true**
 
 
