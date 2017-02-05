@@ -13,9 +13,9 @@ On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a reall
 
 ### How to build the whole PALM project
 * First we reach the run configurations as in the picture below:
-https://cloud.githubusercontent.com/assets/9299450/22627536/15c0e28a-ebc5-11e6-8ad1-4bff844f50a6.png
+![](https://cloud.githubusercontent.com/assets/9299450/22627536/15c0e28a-ebc5-11e6-8ad1-4bff844f50a6.png)
 
 * Define the Configurations properly as specified 
-https://cloud.githubusercontent.com/assets/9299450/22627538/17b731c0-ebc5-11e6-849f-75b7d8b391e0.png
+![](https://cloud.githubusercontent.com/assets/9299450/22627538/17b731c0-ebc5-11e6-849f-75b7d8b391e0.png)
 
 
