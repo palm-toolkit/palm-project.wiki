@@ -24,3 +24,5 @@ On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a reall
 In case you are a local user please make sure to run for the first time the following classes. They help fetch the data from the database and web pages. It is important as the current version of Topic Modelling is based on files stored locally on your machine in the format requested by MALLET. 
 
 ![](https://cloud.githubusercontent.com/assets/9299450/22628404/d8c9719e-ebd3-11e6-84c0-7e0716ff57ad.png)
+
+### Now you are ready to start use the Topic Modeling on PALM-Toolkit. For any question please refer to one of the developing team working on this project. :)
