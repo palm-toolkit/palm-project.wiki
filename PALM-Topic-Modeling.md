@@ -1,4 +1,4 @@
-## Topic Modeling 
+![](https://cloud.githubusercontent.com/assets/9299450/22627535/14b0ccac-ebc5-11e6-8879-c7b69f22934d.png)## Topic Modeling 
 
 In machine learning and natural language processing, a topic model is a type of statistical model for discovering the abstract "topics" that occur in a collection of documents. Topic modeling is a frequently used text-mining tool for discovery of hidden semantic structures in a text body. PALM makes use of MALLET (Machine Learning for Language Toolkit) in order to extract topics over our set of documents covering publications from researchers, conferences and circles. 
 
