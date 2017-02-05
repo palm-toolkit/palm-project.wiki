@@ -25,4 +25,4 @@ In case you are a local user please make sure to run for the first time the foll
 
 ![](https://cloud.githubusercontent.com/assets/9299450/22628404/d8c9719e-ebd3-11e6-84c0-7e0716ff57ad.png)
 
-### Now you are ready to start use the Topic Modeling on PALM-Toolkit. For any question please refer to one of the developing team working on this project. :)
+### Now you are ready to start using the Topic Modeling on PALM-Toolkit. For any question please refer to one of the developing team working on this project. :)
