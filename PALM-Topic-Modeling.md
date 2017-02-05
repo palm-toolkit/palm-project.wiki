@@ -7,7 +7,7 @@ In case you have already cloned the PALM-Toolkit repository please make sure to 
 ### How to Instal Mallet in my computer?
 On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a really simple tutorial of how to install MALLET on your pc. 
 
-### How to integrate MALLET in the already built PALM project?
+### How to integrate MALLET on already built PALM project?
 * First download the MALLET repository on MALLET page. We make use of MALLET 2.08 version. You can find also MALLET on our repository. 
 * To include MALLET together with palm-analytics you have to run the following under Mallet>Run As> Maven Build:  
 ![](https://cloud.githubusercontent.com/assets/9299450/22627535/14b0ccac-ebc5-11e6-8879-c7b69f22934d.png)
@@ -20,4 +20,6 @@ On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a reall
 * Define the Configurations properly as specified 
 ![](https://cloud.githubusercontent.com/assets/9299450/22627538/17b731c0-ebc5-11e6-849f-75b7d8b391e0.png)
 
-
+### Further Information
+In case you are a local user please make sure to run for the first time the following classes. They help fetch the data from the database and web pages. It is important as the current version of Topic Modelling is based on files stored locally on your machine in the format requested by MALLET. 
+![](https://cloud.githubusercontent.com/assets/9299450/22628404/d8c9719e-ebd3-11e6-84c0-7e0716ff57ad.png)
