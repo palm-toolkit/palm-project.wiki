@@ -7,11 +7,15 @@ On the official page of MALLET (http://mallet.cs.umass.edu/) it is found a reall
 
 ### How to integrate MALLET in the already built PALM project?
 * First download the MALLET repository on MALLET page. We make use of MALLET 2.08 version. You can find also MALLET on our repository. 
-* To include MALLET together with palm-analytics you have to run the following under Running Configurations:  
+* To include MALLET together with palm-analytics you have to run the following under Mallet>Run As> Maven Build:  
 ![](https://cloud.githubusercontent.com/assets/9299450/22627535/14b0ccac-ebc5-11e6-8879-c7b69f22934d.png)
 
-### How to build the whole PALM project
-Go on Run Configuration: **clean tomcat7:run** 
 
+### How to build the whole PALM project
+* First we reach the run configurations as in the picture below:
+https://cloud.githubusercontent.com/assets/9299450/22627536/15c0e28a-ebc5-11e6-8ad1-4bff844f50a6.png
+
+* Define the Configurations properly as specified 
+https://cloud.githubusercontent.com/assets/9299450/22627538/17b731c0-ebc5-11e6-849f-75b7d8b391e0.png
 
 
